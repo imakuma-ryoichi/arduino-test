@@ -1,0 +1,12 @@
+.pio
+.pioenvs/
+.piolibdeps/
+.vscode/
+.platformio/
+# Build output
+build/
+# OS files
+.DS_Store
+Thumbs.db
+# IDE
+.idea/
